@@ -543,8 +543,7 @@ void main() {
 5. Миксин кэширования вычислений: Создайте миксин `MemoizationMixin`, сохраняющий результаты тяжелых математических функций в словарь по строковому ключу аргументов.
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dfea7ef7-5f51-4356-ac8e-e77b88e244b5" />
-
-```dart
+dart
 mixin MemoizationMixin {
   final Map<String, dynamic> _cache = {};
 
@@ -572,6 +571,7 @@ class MathSolver with MemoizationMixin {
 
 # 50 дополнительных заданий по ООП
 Эти практические задачи охватывают типовые ситуации разработки Flutter-приложений: модели данных, интерфейсы, сетевое взаимодействие, состояние интерфейса, аналитику и безопасность.
+## Раздел 1: Модели данных, DTO и конструкторы
 
 <img width="1916" height="968" alt="image" src="https://github.com/user-attachments/assets/76c22bb3-00b5-4182-9f63-8ede28397559" />
 
@@ -585,8 +585,25 @@ class MathSolver with MemoizationMixin {
 
 <img width="1919" height="957" alt="image" src="https://github.com/user-attachments/assets/b36ea93b-6562-48dd-b2ae-71228c8dc12c" />
 
+Блок 2: Наследование и иерархия UI-компонентов
 
+<img width="1920" height="934" alt="image" src="https://github.com/user-attachments/assets/c176e854-4199-4be3-a906-80001c464e47" />
 
+<img width="1920" height="942" alt="image" src="https://github.com/user-attachments/assets/f7ba90fc-b7f3-4839-930c-80d003d84496" />
+
+<img width="1915" height="939" alt="image" src="https://github.com/user-attachments/assets/b04a0e40-ea4a-4377-8160-7cf96931a52c" />
+
+<img width="1919" height="963" alt="image" src="https://github.com/user-attachments/assets/100a3e9d-06d7-4cdb-865c-74a493d9adeb" />
+
+Блок 3: Абстрактные контракты, интерфейсы и репозитории
+
+<img width="1493" height="950" alt="image" src="https://github.com/user-attachments/assets/3fc7a8ad-e027-411d-b116-e51e573c3854" />
+
+<img width="1432" height="964" alt="image" src="https://github.com/user-attachments/assets/3dbf536d-edeb-4513-b0f9-05415acbd8d4" />
+
+<img width="1445" height="956" alt="image" src="https://github.com/user-attachments/assets/8f028893-bc22-4579-8ebd-64371a85f91d" />
+
+<img width="1464" height="955" alt="image" src="https://github.com/user-attachments/assets/1fa63c85-2ed3-4a4f-b99c-428cf0e12003" />
 
 
 
