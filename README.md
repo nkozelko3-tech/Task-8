@@ -540,7 +540,7 @@ void main() {
 }
 ```
 
-5. **Миксин кэширования вычислений:** Создайте миксин `MemoizationMixin`, сохраняющий результаты тяжелых математических функций в словарь по строковому ключу аргументов.
+5. Миксин кэширования вычислений: Создайте миксин `MemoizationMixin`, сохраняющий результаты тяжелых математических функций в словарь по строковому ключу аргументов.
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dfea7ef7-5f51-4356-ac8e-e77b88e244b5" />
 
@@ -570,7 +570,7 @@ class MathSolver with MemoizationMixin {
   }
 }
 
-50 Смешанных заданий
+**50 Смешанных заданий**
 
 <img width="1916" height="968" alt="image" src="https://github.com/user-attachments/assets/76c22bb3-00b5-4182-9f63-8ede28397559" />
 
